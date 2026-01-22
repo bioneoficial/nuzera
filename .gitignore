@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Test coverage
+coverage/
+*.lcov
+
+# Development scripts
+scripts/
+# Logs
+logs/
+*.log
+diagrams/*.mmd
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+challenge-full.txt
+
+# Development scripts
+scripts/
+
+# Documentation (keep only README.md)
+memory-bank/
+*.md
+!README.md
+
+# Specification files
+*.pdf
+*.txt
+
+# Submission preparation
+*.zip
